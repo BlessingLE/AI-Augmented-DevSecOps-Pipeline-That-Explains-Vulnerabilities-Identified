@@ -45,8 +45,8 @@ Report Generated → AI Analysis → JSON Output with Fixes
 
 1. **Clone this Repository**
    ```text
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-   cd YOUR_REPO
+   git clone https://github.com/BlessingLE/AI-Augmented-DevSecOps-Pipeline-That-Explains-Vulnerabilities-Identified.git
+   cd AI-Augmented-DevSecOps-Pipeline-That-Explains-Vulnerabilities-Identified
    ```
 2. **Create a virtual environment**
    ```text
